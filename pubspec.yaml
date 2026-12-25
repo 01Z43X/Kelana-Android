@@ -1,0 +1,19 @@
+name: kelana_game
+description: Dunia Fantasy Kelana
+publish_to: none
+version: 1.1.0+2
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.10.0
+  webview_flutter_android: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/studio/index.html
+    - assets/studio/game.js
